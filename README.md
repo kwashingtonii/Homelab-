@@ -54,12 +54,24 @@ flowchart TD
 
 ## Screenshots
 
-### AdGuard Home dashboard
 
-![AdGuard Home dashboard](docs/images/adguard-dashboard.png)
+### 1. Proxmox VE — Virtualization
 
-Network-wide DNS filtering in action: 342 queries in 24 hours, with 18 ads blocked (5.3%). My laptop was the first test client.
+Proxmox VE serves as the foundation of my homelab, hosting virtual machines and LXC containers for my self-hosted infrastructure.
 
+![Proxmox VE Dashboard](docs/images/proxmox-sanitized.webp)
+
+### 2. Portainer — Container Management
+
+Portainer CE provides a web-based interface for managing Docker containers, monitoring workloads, and deploying self-hosted applications.
+
+![Portainer Container Dashboard](docs/images/portainer-sanitized.webp)
+
+### 3. AdGuard Home — Network-Wide DNS Filtering
+
+AdGuard Home provides network-wide DNS filtering to block advertisements and unwanted domains. The dashboard shows my initial testing results.
+
+![AdGuard Home Dashboard](docs/images/adguardhome-sanitized.webp)
 ## What I Built
 
 1. Installed Proxmox VE on bare metal, replacing Windows 10 on the mini PC.
